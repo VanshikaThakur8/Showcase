@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — Premium Dashboard</title>
+  <link rel="stylesheet" href="styles_new.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Animated background particles -->
+  <div class="particles"></div>
+  <div class="particles particles-2"></div>
+  
+  <div class="container">
+    <div class="card home-card">
+      <!-- Header Section -->
+      <div class="header-section">
+        <div class="welcome-icon">
+          <i class="fas fa-sparkles"></i>
+        </div>
+        <h1>Welcome Back, <span id="welcomeName">Guest</span></h1> baby ek brr mera connect kro ok
+        <p class="lead">
+          <i class="fas fa-shield-alt"></i>
+          Your secure premium dashboard awaits
+        </p>
+      </div>
+
+      <!-- Profile Section -->
+      <div class="profile-section">
+        <div class="profile-box">
+          <div class="avatar" id="avatar">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="profile-info">
+            <div id="userEmail" class="user-email">
+              <i class="fas fa-envelope"></i>
+              guest@example.com
+            </div>
+            <div class="user-role">
+              <i class="fas fa-crown"></i>
+              Premium Member
+            </div>
+          </div>
+          <div class="status-indicator online"></div>
+        </div>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="stat-info">
+            <div class="stat-number">24</div>
+            <div class="stat-label">Projects</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="stat-info">
+            <div class="stat-number">156h</div>
+            <div class="stat-label">This Month</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="stat-info">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Success Rate</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="home-buttons">
+        <button id="logoutBtn" class="btn secondary">
+          <i class="fas fa-sign-out-alt"></i>
+          <span>Logout</span>
+        </button>
+        <a href="login.html" class="btn primary">
+          <i class="fas fa-key"></i>
+          <span>Login Page</span>
+        </a>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer-links">
+        <span>New to our platform?</span>
+        <a class="highlight-link" href="register.html">
+          <i class="fas fa-user-plus"></i>
+          Create Account
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
